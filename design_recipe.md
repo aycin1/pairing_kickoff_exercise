@@ -23,11 +23,11 @@ Order is kept: names appear in the same order they were given.
 ## 2 function signature
 ```python
 # Parameters:
-# - 
+# - List of strings
 # Return type:
-# - 
+# - String
 # Side Effects:
-# - 
+# - None
 def your_function():
     pass
 ```
@@ -35,8 +35,11 @@ def your_function():
 ## 3 examples
 ```python
 # scenario 1
+# participants([]) => ""
 
 # scenario 2
+# participants(["Bart"]) => "Bart"
 
 # scenario 3
+# participants(["Bart", "Lisa"]) => "Bart & Lisa"
 ```

@@ -1,0 +1,2 @@
+def participants(names):
+  return ""
