@@ -5,3 +5,6 @@ def test_no_participants():
 
 def test_one_item_in_list_returns_name():
   assert participants(["Bart"]) == "Bart"
+
+def test_two_participants_returns_two_items_in_list():
+  assert participants(["Bart", "Lisa"]) == "Bart & Lisa"
